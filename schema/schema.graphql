@@ -1,0 +1,122 @@
+type Query {
+  # ユーザー関連
+  user(id: ID!): User
+  users(limit: Int = 10, offset: Int = 0): [User!]!
+  
+  # 投稿関連
+  post(id: ID!): Post
+  posts(limit: Int = 10, offset: Int = 0): [Post!]!
+  postsByUser(userId: ID!, limit: Int = 10, offset: Int = 0): [Post!]!
+  
+  # コメント関連
+  comment(id: ID!): Comment
+  comments(limit: Int = 10, offset: Int = 0): [Comment!]!
+  commentsByPost(postId: ID!, limit: Int = 10, offset: Int = 0): [Comment!]!
+  
+  # 統計情報（重い処理のテスト用）
+  stats: Stats!
+}
+
+type Mutation {
+  # ユーザー作成・更新
+  createUser(input: CreateUserInput!): User!
+  updateUser(id: ID!, input: UpdateUserInput!): User!
+  
+  # 投稿作成・更新
+  createPost(input: CreatePostInput!): Post!
+  updatePost(id: ID!, input: UpdatePostInput!): Post!
+  
+  # コメント作成・更新
+  createComment(input: CreateCommentInput!): Comment!
+  updateComment(id: ID!, input: UpdateCommentInput!): Comment!
+}
+
+type User {
+  id: ID!
+  email: String!
+  username: String!
+  name: String!
+  bio: String
+  avatar: String
+  createdAt: String!
+  updatedAt: String!
+  
+  # リレーション
+  posts(limit: Int = 10, offset: Int = 0): [Post!]!
+  comments(limit: Int = 10, offset: Int = 0): [Comment!]!
+  postsCount: Int!
+  commentsCount: Int!
+}
+
+type Post {
+  id: ID!
+  title: String!
+  content: String!
+  published: Boolean!
+  createdAt: String!
+  updatedAt: String!
+  
+  # リレーション
+  author: User!
+  comments(limit: Int = 10, offset: Int = 0): [Comment!]!
+  commentsCount: Int!
+}
+
+type Comment {
+  id: ID!
+  content: String!
+  createdAt: String!
+  updatedAt: String!
+  
+  # リレーション
+  author: User!
+  post: Post!
+}
+
+type Stats {
+  totalUsers: Int!
+  totalPosts: Int!
+  totalComments: Int!
+  mostActiveUser: User
+  mostCommentedPost: Post
+}
+
+# Input Types
+input CreateUserInput {
+  email: String!
+  username: String!
+  name: String!
+  bio: String
+  avatar: String
+}
+
+input UpdateUserInput {
+  email: String
+  username: String
+  name: String
+  bio: String
+  avatar: String
+}
+
+input CreatePostInput {
+  title: String!
+  content: String!
+  published: Boolean = false
+  authorId: ID!
+}
+
+input UpdatePostInput {
+  title: String
+  content: String
+  published: Boolean
+}
+
+input CreateCommentInput {
+  content: String!
+  authorId: ID!
+  postId: ID!
+}
+
+input UpdateCommentInput {
+  content: String
+}

@@ -1,0 +1,25 @@
+{
+  "name": "graphql-benchmarks",
+  "version": "1.0.0",
+  "description": "GraphQL server benchmarking scripts",
+  "main": "benchmark.js",
+  "scripts": {
+    "benchmark": "node benchmark.js",
+    "benchmark:single": "node single-benchmark.js",
+    "analyze": "node analyze-results.js"
+  },
+  "dependencies": {
+    "autocannon": "^7.12.0",
+    "axios": "^1.6.0",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "table": "^6.8.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0"
+  },
+  "keywords": ["graphql", "benchmark", "performance"],
+  "author": "",
+  "license": "MIT"
+}

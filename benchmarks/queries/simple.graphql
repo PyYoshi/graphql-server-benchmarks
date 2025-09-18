@@ -1,0 +1,7 @@
+query SimpleQuery {
+  users(limit: 10) {
+    id
+    name
+    email
+  }
+}

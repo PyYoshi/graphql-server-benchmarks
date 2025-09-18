@@ -1,0 +1,30 @@
+{
+  "name": "apollo-server-benchmark",
+  "version": "1.0.0",
+  "description": "GraphQL Apollo Server implementation for benchmarking",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node src/test.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.0.0",
+    "@as-integrations/express5": "^1.1.2",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "graphql": "^16.11.0",
+    "graphql-tag": "^2.12.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "keywords": [
+    "graphql",
+    "apollo",
+    "benchmark"
+  ],
+  "author": "",
+  "license": "MIT"
+}

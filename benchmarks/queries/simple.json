@@ -1,0 +1,1 @@
+{"query": "query { users(limit: 5) { id name email } }"}

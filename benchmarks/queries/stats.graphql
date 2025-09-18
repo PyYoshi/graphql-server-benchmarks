@@ -1,0 +1,22 @@
+query StatsQuery {
+  stats {
+    totalUsers
+    totalPosts
+    totalComments
+    mostActiveUser {
+      id
+      name
+      email
+      postsCount
+      commentsCount
+    }
+    mostCommentedPost {
+      id
+      title
+      commentsCount
+      author {
+        name
+      }
+    }
+  }
+}

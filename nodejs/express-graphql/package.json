@@ -1,0 +1,22 @@
+{
+  "name": "express-graphql-benchmark",
+  "version": "1.0.0",
+  "description": "Express + express-graphql implementation for benchmarking",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node src/test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-graphql": "^0.12.0",
+    "graphql": "^16.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "keywords": ["express", "graphql", "express-graphql", "benchmark"],
+  "author": "",
+  "license": "MIT"
+}

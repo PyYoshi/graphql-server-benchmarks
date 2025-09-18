@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1",
+    "content": "Great introduction to GraphQL! I've been looking for a comprehensive guide like this.",
+    "authorId": "2",
+    "postId": "1",
+    "createdAt": "2023-03-02T10:15:00Z",
+    "updatedAt": "2023-03-02T10:15:00Z"
+  },
+  {
+    "id": "2",
+    "content": "Thanks for sharing! The query language aspect is particularly interesting.",
+    "authorId": "3",
+    "postId": "1",
+    "createdAt": "2023-03-03T14:30:00Z",
+    "updatedAt": "2023-03-03T14:30:00Z"
+  },
+  {
+    "id": "3",
+    "content": "How does GraphQL compare to REST in terms of performance?",
+    "authorId": "4",
+    "postId": "1",
+    "createdAt": "2023-03-04T09:45:00Z",
+    "updatedAt": "2023-03-04T09:45:00Z"
+  },
+  {
+    "id": "4",
+    "content": "Excellent article! The scalability tips are very practical.",
+    "authorId": "5",
+    "postId": "2",
+    "createdAt": "2023-04-16T08:20:00Z",
+    "updatedAt": "2023-04-16T08:20:00Z"
+  },
+  {
+    "id": "5",
+    "content": "I've implemented some of these patterns in production. They work great!",
+    "authorId": "6",
+    "postId": "2",
+    "createdAt": "2023-04-17T11:35:00Z",
+    "updatedAt": "2023-04-17T11:35:00Z"
+  },
+  {
+    "id": "6",
+    "content": "Code splitting has dramatically improved our app's performance. Thanks for the detailed explanation!",
+    "authorId": "7",
+    "postId": "3",
+    "createdAt": "2023-05-23T15:20:00Z",
+    "updatedAt": "2023-05-23T15:20:00Z"
+  },
+  {
+    "id": "7",
+    "content": "The caching strategies section is gold. Saved me hours of research.",
+    "authorId": "8",
+    "postId": "3",
+    "createdAt": "2023-05-24T12:45:00Z",
+    "updatedAt": "2023-05-24T12:45:00Z"
+  },
+  {
+    "id": "8",
+    "content": "DevOps is such a broad field. This post does a great job breaking it down.",
+    "authorId": "9",
+    "postId": "4",
+    "createdAt": "2023-06-11T09:10:00Z",
+    "updatedAt": "2023-06-11T09:10:00Z"
+  },
+  {
+    "id": "9",
+    "content": "Container orchestration with Kubernetes is a game changer.",
+    "authorId": "10",
+    "postId": "4",
+    "createdAt": "2023-06-12T16:25:00Z",
+    "updatedAt": "2023-06-12T16:25:00Z"
+  },
+  {
+    "id": "10",
+    "content": "React Hooks completely changed how I write components. Great explanation!",
+    "authorId": "1",
+    "postId": "5",
+    "createdAt": "2023-07-04T13:40:00Z",
+    "updatedAt": "2023-07-04T13:40:00Z"
+  },
+  {
+    "id": "11",
+    "content": "Custom hooks are so powerful. Do you have any advanced examples?",
+    "authorId": "2",
+    "postId": "5",
+    "createdAt": "2023-07-05T10:55:00Z",
+    "updatedAt": "2023-07-05T10:55:00Z"
+  },
+  {
+    "id": "12",
+    "content": "Database indexing is often overlooked. This post highlights its importance perfectly.",
+    "authorId": "3",
+    "postId": "6",
+    "createdAt": "2023-08-19T14:30:00Z",
+    "updatedAt": "2023-08-19T14:30:00Z"
+  },
+  {
+    "id": "13",
+    "content": "Query optimization saved our application from performance issues. Essential reading!",
+    "authorId": "4",
+    "postId": "6",
+    "createdAt": "2023-08-20T11:15:00Z",
+    "updatedAt": "2023-08-20T11:15:00Z"
+  },
+  {
+    "id": "14",
+    "content": "Machine learning seemed intimidating before reading this. Great beginner guide!",
+    "authorId": "5",
+    "postId": "7",
+    "createdAt": "2023-09-06T16:50:00Z",
+    "updatedAt": "2023-09-06T16:50:00Z"
+  },
+  {
+    "id": "15",
+    "content": "The Python examples are very clear and easy to follow.",
+    "authorId": "7",
+    "postId": "7",
+    "createdAt": "2023-09-07T08:25:00Z",
+    "updatedAt": "2023-09-07T08:25:00Z"
+  },
+  {
+    "id": "16",
+    "content": "Mobile development is evolving so fast. Thanks for keeping us updated!",
+    "authorId": "8",
+    "postId": "8",
+    "createdAt": "2023-10-13T12:40:00Z",
+    "updatedAt": "2023-10-13T12:40:00Z"
+  },
+  {
+    "id": "17",
+    "content": "Cross-platform frameworks are getting better every year.",
+    "authorId": "9",
+    "postId": "8",
+    "createdAt": "2023-10-14T15:10:00Z",
+    "updatedAt": "2023-10-14T15:10:00Z"
+  },
+  {
+    "id": "18",
+    "content": "Security should definitely be a priority from day one. Great reminder!",
+    "authorId": "10",
+    "postId": "9",
+    "createdAt": "2023-11-08T09:35:00Z",
+    "updatedAt": "2023-11-08T09:35:00Z"
+  },
+  {
+    "id": "19",
+    "content": "The OWASP Top 10 section is particularly valuable for developers.",
+    "authorId": "1",
+    "postId": "9",
+    "createdAt": "2023-11-09T14:20:00Z",
+    "updatedAt": "2023-11-09T14:20:00Z"
+  },
+  {
+    "id": "20",
+    "content": "Technical writing is an undervalued skill. This guide is spot on!",
+    "authorId": "2",
+    "postId": "10",
+    "createdAt": "2023-12-21T11:45:00Z",
+    "updatedAt": "2023-12-21T11:45:00Z"
+  },
+  {
+    "id": "21",
+    "content": "Documentation can make or break a project. Thanks for the practical tips!",
+    "authorId": "3",
+    "postId": "10",
+    "createdAt": "2023-12-22T16:30:00Z",
+    "updatedAt": "2023-12-22T16:30:00Z"
+  },
+  {
+    "id": "22",
+    "content": "Rust's ownership model is fascinating. Coming from a GC background, it's quite different.",
+    "authorId": "4",
+    "postId": "11",
+    "createdAt": "2024-01-15T10:20:00Z",
+    "updatedAt": "2024-01-15T10:20:00Z"
+  },
+  {
+    "id": "23",
+    "content": "The performance benefits of Rust are impressive. Considering it for our next project.",
+    "authorId": "6",
+    "postId": "11",
+    "createdAt": "2024-01-16T13:55:00Z",
+    "updatedAt": "2024-01-16T13:55:00Z"
+  },
+  {
+    "id": "24",
+    "content": "Goroutines make concurrent programming so much easier compared to traditional threads.",
+    "authorId": "7",
+    "postId": "12",
+    "createdAt": "2024-02-09T09:40:00Z",
+    "updatedAt": "2024-02-09T09:40:00Z"
+  },
+  {
+    "id": "25",
+    "content": "The channel patterns in Go are elegant. Great examples in this post!",
+    "authorId": "8",
+    "postId": "12",
+    "createdAt": "2024-02-10T15:25:00Z",
+    "updatedAt": "2024-02-10T15:25:00Z"
+  }
+]

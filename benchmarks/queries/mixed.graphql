@@ -1,0 +1,22 @@
+query MixedQuery {
+  users(limit: 3) {
+    id
+    name
+    posts(limit: 2) {
+      id
+      title
+    }
+    postsCount
+  }
+  posts(limit: 3) {
+    id
+    title
+    author {
+      name
+    }
+  }
+  stats {
+    totalUsers
+    totalPosts
+  }
+}

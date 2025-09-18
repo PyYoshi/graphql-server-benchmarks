@@ -1,0 +1,137 @@
+[
+  {
+    "id": "1",
+    "title": "Getting Started with GraphQL",
+    "content": "GraphQL is a query language for APIs and a runtime for fulfilling those queries with your existing data. In this post, we'll explore the basics of GraphQL and why it's becoming increasingly popular among developers.",
+    "published": true,
+    "authorId": "1",
+    "createdAt": "2023-03-01T09:00:00Z",
+    "updatedAt": "2023-03-01T09:00:00Z"
+  },
+  {
+    "id": "2",
+    "title": "Building Scalable APIs with Node.js",
+    "content": "Node.js has revolutionized server-side development. This comprehensive guide covers best practices for building scalable APIs that can handle millions of requests per day.",
+    "published": true,
+    "authorId": "1",
+    "createdAt": "2023-04-15T14:30:00Z",
+    "updatedAt": "2023-04-15T14:30:00Z"
+  },
+  {
+    "id": "3",
+    "title": "Frontend Performance Optimization Techniques",
+    "content": "Performance is crucial for user experience. Learn advanced techniques for optimizing frontend applications, including code splitting, lazy loading, and caching strategies.",
+    "published": true,
+    "authorId": "2",
+    "createdAt": "2023-05-22T11:15:00Z",
+    "updatedAt": "2023-05-22T11:15:00Z"
+  },
+  {
+    "id": "4",
+    "title": "DevOps Best Practices for Modern Applications",
+    "content": "Modern application deployment requires sophisticated DevOps practices. This post covers containerization, CI/CD pipelines, and monitoring strategies for production systems.",
+    "published": true,
+    "authorId": "3",
+    "createdAt": "2023-06-10T16:45:00Z",
+    "updatedAt": "2023-06-10T16:45:00Z"
+  },
+  {
+    "id": "5",
+    "title": "Understanding React Hooks",
+    "content": "React Hooks have transformed how we write React components. This deep dive explores useState, useEffect, and custom hooks with practical examples.",
+    "published": true,
+    "authorId": "4",
+    "createdAt": "2023-07-03T08:20:00Z",
+    "updatedAt": "2023-07-03T08:20:00Z"
+  },
+  {
+    "id": "6",
+    "title": "Database Optimization Strategies",
+    "content": "Database performance can make or break your application. Learn about indexing, query optimization, and database design patterns that scale.",
+    "published": true,
+    "authorId": "5",
+    "createdAt": "2023-08-18T13:10:00Z",
+    "updatedAt": "2023-08-18T13:10:00Z"
+  },
+  {
+    "id": "7",
+    "title": "Machine Learning for Beginners",
+    "content": "Machine learning doesn't have to be intimidating. This beginner-friendly guide introduces key concepts and provides hands-on examples using Python.",
+    "published": true,
+    "authorId": "6",
+    "createdAt": "2023-09-05T10:30:00Z",
+    "updatedAt": "2023-09-05T10:30:00Z"
+  },
+  {
+    "id": "8",
+    "title": "Mobile App Development Trends 2024",
+    "content": "The mobile development landscape is constantly evolving. Discover the latest trends, frameworks, and best practices for building modern mobile applications.",
+    "published": true,
+    "authorId": "7",
+    "createdAt": "2023-10-12T15:45:00Z",
+    "updatedAt": "2023-10-12T15:45:00Z"
+  },
+  {
+    "id": "9",
+    "title": "Cybersecurity Fundamentals",
+    "content": "Security should be built into every application from the ground up. Learn about common vulnerabilities and how to protect your applications from attacks.",
+    "published": true,
+    "authorId": "8",
+    "createdAt": "2023-11-07T12:00:00Z",
+    "updatedAt": "2023-11-07T12:00:00Z"
+  },
+  {
+    "id": "10",
+    "title": "The Art of Technical Writing",
+    "content": "Good documentation is as important as good code. This guide covers techniques for writing clear, concise, and helpful technical documentation.",
+    "published": true,
+    "authorId": "10",
+    "createdAt": "2023-12-20T09:25:00Z",
+    "updatedAt": "2023-12-20T09:25:00Z"
+  },
+  {
+    "id": "11",
+    "title": "Rust for Systems Programming",
+    "content": "Rust offers memory safety without garbage collection. Explore how Rust is changing systems programming and why it's gaining popularity for performance-critical applications.",
+    "published": true,
+    "authorId": "5",
+    "createdAt": "2024-01-14T14:15:00Z",
+    "updatedAt": "2024-01-14T14:15:00Z"
+  },
+  {
+    "id": "12",
+    "title": "Go Concurrency Patterns",
+    "content": "Go's concurrency model is one of its strongest features. Learn about goroutines, channels, and common concurrency patterns that make Go programs efficient.",
+    "published": true,
+    "authorId": "9",
+    "createdAt": "2024-02-08T11:40:00Z",
+    "updatedAt": "2024-02-08T11:40:00Z"
+  },
+  {
+    "id": "13",
+    "title": "Building Real-time Applications",
+    "content": "Real-time features are essential for modern web applications. Learn how to implement WebSocket connections, real-time notifications, and live data updates.",
+    "published": false,
+    "authorId": "2",
+    "createdAt": "2024-03-01T16:30:00Z",
+    "updatedAt": "2024-03-01T16:30:00Z"
+  },
+  {
+    "id": "14",
+    "title": "Microservices Architecture Guide",
+    "content": "Microservices can solve scalability challenges but introduce complexity. This comprehensive guide covers when and how to adopt microservices architecture.",
+    "published": false,
+    "authorId": "3",
+    "createdAt": "2024-03-15T08:45:00Z",
+    "updatedAt": "2024-03-15T08:45:00Z"
+  },
+  {
+    "id": "15",
+    "title": "Testing Strategies for Modern Applications",
+    "content": "Comprehensive testing is crucial for reliable software. Explore unit testing, integration testing, and end-to-end testing strategies with practical examples.",
+    "published": false,
+    "authorId": "4",
+    "createdAt": "2024-04-02T13:20:00Z",
+    "updatedAt": "2024-04-02T13:20:00Z"
+  }
+]
