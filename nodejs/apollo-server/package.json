@@ -9,7 +9,7 @@
     "test": "node src/test.js"
   },
   "dependencies": {
-    "@apollo/server": "^5.0.0",
+    "@apollo/server": "^5.4.0",
     "@as-integrations/express5": "^1.1.2",
     "body-parser": "^2.2.0",
     "cors": "^2.8.5",
